@@ -1,0 +1,5 @@
+﻿@CalculatorApp_HostAddress = https://localhost:7252
+
+POST {{CalculatorApp_HostAddress}}/calc
+
+###
